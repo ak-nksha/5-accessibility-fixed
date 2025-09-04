@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 519 519">
+  <defs>
+    <style>
+      .cls-1 {
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-2 {
+        fill: #f6cbca;
+      }
+
+      .cls-3 {
+        fill: #613e31;
+      }
+    </style>
+    <filter id="drop-shadow-1" x="88.05" y="207.93" width="353.2" height="108.23" filterUnits="userSpaceOnUse">
+      <feOffset dx="5.1" dy="5.1"/>
+      <feGaussianBlur result="blur" stdDeviation="0"/>
+      <feFlood flood-color="#fff" flood-opacity="1"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <circle class="cls-2" cx="259.5" cy="259.5" r="259.5"/>
+      <g class="cls-1">
+        <path class="cls-3" d="M103.9,251.58h21.75v14.4h-21.75v29.53h27.37v14.4h-43.21v-100.82h43.21v14.4h-27.37v28.09Z"/>
+        <path class="cls-3" d="M158.77,236.89v73.02h-14.26v-100.82h19.87l16.28,60.35v-60.35h14.11v100.82h-16.27l-19.73-73.02Z"/>
+        <path class="cls-3" d="M225.6,251.58h21.75v14.4h-21.75v29.53h27.37v14.4h-43.21v-100.82h43.21v14.4h-27.37v28.09Z"/>
+        <path class="cls-3" d="M299.47,309.91c-.86-2.59-1.44-4.18-1.44-12.39v-15.85c0-9.36-3.16-12.82-10.37-12.82h-5.47v41.05h-15.85v-100.82h23.91c16.42,0,23.48,7.63,23.48,23.19v7.92c0,10.37-3.31,17.14-10.37,20.45,7.92,3.31,10.51,10.94,10.51,21.46v15.56c0,4.9.14,8.5,1.73,12.24h-16.13ZM282.19,223.49v30.97h6.19c5.9,0,9.51-2.59,9.51-10.66v-9.94c0-7.2-2.45-10.37-8.07-10.37h-7.63Z"/>
+        <path class="cls-3" d="M351.61,253.74h22.18v31.98c0,16.13-8.07,25.35-23.62,25.35s-23.62-9.22-23.62-25.35v-52.43c0-16.13,8.06-25.35,23.62-25.35s23.62,9.22,23.62,25.35v9.8h-14.98v-10.8c0-7.2-3.16-9.94-8.21-9.94s-8.2,2.74-8.2,9.94v54.44c0,7.2,3.16,9.79,8.2,9.79s8.21-2.59,8.21-9.79v-18.58h-7.2v-14.4Z"/>
+        <path class="cls-3" d="M400.29,276.49l-20.02-67.41h16.57l12.1,45.94,12.1-45.94h15.12l-20.02,67.41v33.41h-15.84v-33.41Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
